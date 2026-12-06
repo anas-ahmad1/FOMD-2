@@ -47,7 +47,7 @@ const Blogs = () => {
         <title>Blog | Houston Real Estate Tips | Post Oak Realty Advisors</title>
         <meta
           name="description"
-          content="Houston real estate insights from Post Oak Realty Advisors: tips on selling your home, low commission realtor services, cash offers and more."
+          content="Houston real estate insights from Post Oak Realty Advisors: tips on selling your home, pre-sale renovations, cash offers and more."
         />
         <meta name="keywords" content={allKeywords} />
         <link rel="canonical" href={`${SITE}/blogs`} />

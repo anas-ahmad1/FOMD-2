@@ -15,18 +15,18 @@ const Homepage = () => {
     <>
       <Helmet>
         <title>
-          Post Oak Realty Advisors | Low Commission Realtors & Cash Home Buyers in
-          Houston
+          Post Oak Realty Advisors | Houston Realtors, Cash Offers & Pre-Sale
+          Renovations
         </title>
 
         <meta
           name="description"
-          content="Post Oak Realty Advisors helps homeowners in Houston sell fast and profit more — offering low commission realtor services, cash home offers, and no-upfront-cost renovations."
+          content="Post Oak Realty Advisors helps homeowners in Houston sell fast and profit more — offering full-service listings, cash home offers, and no-upfront-cost renovations."
         />
 
         <meta
           name="keywords"
-          content="low commission realtor Houston, cash home buyers Houston, renovate before selling, real estate investors Houston, sell your house fast, home renovations before sale, full service realtor low fees"
+          content="Houston realtor, cash home buyers Houston, renovate before selling, real estate investors Houston, sell your house fast, home renovations before sale, full service realtor low fees"
         />
 
         <link rel="canonical" href="https://postoakrealtytx.com/" />
@@ -37,7 +37,7 @@ const Homepage = () => {
         />
         <meta
           property="og:description"
-          content="Houston's full-service real estate partner: offering low commission realtor fees, immediate cash offers, and no-cost-to-you renovation programs."
+          content="Houston's full-service real estate partner: offering full-service listings, immediate cash offers, and no-cost-to-you renovation programs."
         />
         <meta property="og:url" content="https://postoakrealtytx.com/" />
         <meta property="og:site_name" content="Post Oak Realty Advisors" />
@@ -50,11 +50,11 @@ const Homepage = () => {
         <meta name="twitter:card" content="summary_large_image" />
         <meta
           name="twitter:title"
-          content="Post Oak Realty Advisors: Low Commission Realtors in Houston"
+          content="Post Oak Realty Advisors: Houston Real Estate Advisors"
         />
         <meta
           name="twitter:description"
-          content="Stop paying high fees. We help Houston homeowners profit more with low commissions, fast cash offers, and pre-sale renovations."
+          content="Stop paying high fees. We help Houston homeowners profit more with transparent fees, fast cash offers, and pre-sale renovations."
         />
         <meta name="twitter:image" content={socialImage} />
 

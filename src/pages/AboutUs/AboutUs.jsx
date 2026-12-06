@@ -41,25 +41,25 @@ const AboutUs = () => {
     <>
       <Helmet>
         <title>
-          About Us | Post Oak Realty Advisors — Ethical, Low Commission Realtors in
+          About Us | Post Oak Realty Advisors — Ethical, Full-Service Realtors in
           Houston
         </title>
 
         <meta
           name="description"
-          content="Post Oak Realty Advisors is a Houston-based, ethical real estate company offering low-commission realtor services, fair cash offers, and full-service renovation-to-sale solutions. Meet the team committed to transparency, value, and helping homeowners sell for top dollar."
+          content="Post Oak Realty Advisors is a Houston-based, ethical real estate company offering full-service realtor services, fair cash offers, and full-service renovation-to-sale solutions. Meet the team committed to transparency, value, and helping homeowners sell for top dollar."
         />
 
         <meta
           name="keywords"
-          content="ethical real estate company, low commission realtor Houston, full service realtor low fees, fair honest cash offer, cash home buyers Houston, renovate before you sell, sell your home for less commission, Houston real estate experts"
+          content="ethical real estate company, Houston realtor, full service realtor, fair honest cash offer, cash home buyers Houston, renovate before you sell, Houston real estate experts"
         />
 
         <link rel="canonical" href="https://postoakrealtytx.com/about-us" />
 
         <meta
           property="og:title"
-          content="Meet the Team: The Ethical, Low Commission Realtors of Post Oak Realty Advisors"
+          content="Meet the Team: The Ethical Houston Realtors of Post Oak Realty Advisors"
         />
         <meta
           property="og:description"
@@ -80,7 +80,7 @@ const AboutUs = () => {
         />
         <meta
           name="twitter:description"
-          content="Our co-founders and partners bring expertise in renovations, low commission sales, and ethical real estate investing to every client."
+          content="Our co-founders and partners bring expertise in renovations, home sales, and ethical real estate investing to every client."
         />
         <meta name="twitter:image" content={socialImage} />
 
@@ -91,7 +91,7 @@ const AboutUs = () => {
       "name": "Post Oak Realty Advisors",
       "url": "https://postoakrealtytx.com/about-us",
       "telephone": "+1-713-497-6931",
-      "description": "Post Oak Realty Advisors is a Houston-based real estate company offering low commission realtor services, cash home purchases, and renovation-first selling strategies with transparent fees.",
+      "description": "Post Oak Realty Advisors is a Houston-based real estate company offering full-service realtor services, cash home purchases, and renovation-first selling strategies with transparent fees.",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Clear Lake City",

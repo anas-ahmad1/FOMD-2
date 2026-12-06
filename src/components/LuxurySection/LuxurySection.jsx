@@ -37,7 +37,8 @@ const LuxurySection = () => {
                 {inView && (
                   <CountUp
                     start={0}
-                    end={7}
+                    end={7.5}
+                    decimals={1}
                     duration={2}
                     separator=","
                     prefix="$"

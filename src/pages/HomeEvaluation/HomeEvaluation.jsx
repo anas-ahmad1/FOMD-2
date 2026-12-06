@@ -62,7 +62,8 @@ const HomeEvaluation = () => {
 
           setIsSubmitting(false);
         },
-        () => {
+        (error) => {
+          console.error("EmailJS send failed:", error?.status, error?.text);
           toast.error("Failed to send email. Please try again!", {
             position: "top-right",
             autoClose: 3000,
@@ -82,12 +83,12 @@ const HomeEvaluation = () => {
 
         <meta
           name="description"
-          content="Get a free, no-obligation home evaluation from Post Oak Realty Advisors. Discover your home's market value and learn how to sell for top dollar with Houston's trusted low commission real estate experts."
+          content="Get a free, no-obligation home evaluation from Post Oak Realty Advisors. Discover your home's market value and learn how to sell for top dollar with Houston's trusted real estate experts."
         />
 
         <meta
           name="keywords"
-          content="free home evaluation, home value estimate Houston, how much is my home worth, real estate evaluation Houston, no obligation home evaluation, Houston home appraisal for sellers, sell your home for top dollar, low commission realtor Houston"
+          content="free home evaluation, home value estimate Houston, how much is my home worth, real estate evaluation Houston, no obligation home evaluation, Houston home appraisal for sellers, sell your home for top dollar, full service realtor Houston"
         />
 
         <link rel="canonical" href="https://postoakrealtytx.com/home-evaluation" />
@@ -172,7 +173,7 @@ const HomeEvaluation = () => {
         <div className="contact-us-right-container">
           <div className="contact-us-form">
             <form onSubmit={handleSubmit}>
-              <div className="contact-us-form-heading">Get in Touch</div>
+              <div className="contact-us-form-heading">Request Home Evaluation</div>
               <div className="contact-us-form-text-secondary">
                 Our Houston home evaluation experts will analyze your property
                 and give you a fair estimate, completely free and with no

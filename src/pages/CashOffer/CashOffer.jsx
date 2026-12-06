@@ -64,7 +64,8 @@ const CashOffer = () => {
 
           setIsSubmitting(false);
         },
-        () => {
+        (error) => {
+          console.error("EmailJS send failed:", error?.status, error?.text);
           toast.error("Failed to send email. Please try again!", {
             position: "top-right",
             autoClose: 3000,

@@ -1,0 +1,54 @@
+/* Layout and form styles are shared with the Free Home Evaluation page;
+   the arrow list styles are shared with the Fair Cash Offer page. */
+h1.contact-us-heading {
+  margin-bottom: 0;
+}
+
+.senior-services h2 {
+  font-family: "Montserrat", sans-serif;
+  font-size: clamp(1.3rem, 1.1rem + 0.7vw, 1.6rem);
+  font-weight: 500;
+  margin-bottom: 0.75rem;
+}
+
+.senior-services p {
+  margin-bottom: 1.25rem;
+}
+
+.cash-offer-points.senior-services ul {
+  grid-template-columns: 1fr;
+}
+
+/* Keep wrapped lines aligned with the text instead of under the arrow */
+.senior-services li {
+  display: flex;
+}
+
+/* This form has fewer fields than the others. On tablets the card fits its
+   content; on desktop the message box grows so both columns end together. */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .senior-form-container {
+    align-self: start;
+  }
+}
+
+@media (min-width: 1025px) {
+  .senior-form-container form {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+
+  .senior-form-container .message-row {
+    flex: 1;
+  }
+
+  .senior-form-container .message-row .input-container {
+    display: flex;
+  }
+
+  .senior-form-container .message-row textarea {
+    height: auto;
+    min-height: 4.5rem;
+  }
+}

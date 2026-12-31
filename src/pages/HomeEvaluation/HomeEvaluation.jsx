@@ -27,6 +27,7 @@ const HomeEvaluation = () => {
     setIsSubmitting(true);
 
     const formData = {
+      formType: "Free Home Evaluation",
       firstName: formValues.firstName,
       lastName: formValues.lastName,
       email: formValues.email,

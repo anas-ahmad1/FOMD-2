@@ -8,6 +8,7 @@ import Navbar from "./components/Navbar/Navbar.jsx";
 import Homepage from "./pages/Homepage/Homepage.jsx";
 import HomeEvaluation from "./pages/HomeEvaluation/HomeEvaluation.jsx";
 import CashOffer from "./pages/CashOffer/CashOffer.jsx";
+import SeniorTransition from "./pages/SeniorTransition/SeniorTransition.jsx";
 import Blogs from "./pages/Blogs/Blogs.jsx";
 import NotFound from "./pages/NotFound/NotFound.jsx";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
@@ -28,6 +29,10 @@ function App() {
             <Route path="/" element={<Homepage />} />
             <Route path="/home-evaluation" element={<HomeEvaluation />} />
             <Route path="/cash-offer" element={<CashOffer />} />
+            <Route
+              path="/senior-transition-services"
+              element={<SeniorTransition />}
+            />
             <Route path="/about-us" element={<AboutUs />} />
             <Route path="/blogs" element={<Blogs />} />
             <Route path="*" element={<NotFound />} />

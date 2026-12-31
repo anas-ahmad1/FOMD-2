@@ -166,7 +166,7 @@ const SeniorTransition = () => {
           </div>
         </div>
 
-        <div className="contact-us-right-container senior-form-container">
+        <div className="contact-us-right-container">
           <div className="contact-us-form">
             <form onSubmit={handleSubmit}>
               <div className="contact-us-form-heading">Get in Touch</div>
@@ -188,7 +188,7 @@ const SeniorTransition = () => {
                   />
                 </div>
               </div>
-              <div className="form-row">
+              <div className="form-row form-row-contact">
                 <div className="input-container">
                   <img
                     src={FormEmail}
@@ -206,8 +206,6 @@ const SeniorTransition = () => {
                     onChange={handleChange}
                   />
                 </div>
-              </div>
-              <div className="form-row">
                 <div className="input-container">
                   <img
                     src={FormMobile}
@@ -240,7 +238,7 @@ const SeniorTransition = () => {
                   />
                 </div>
               </div>
-              <div className="form-row message-row">
+              <div className="form-row">
                 <div className="input-container">
                   <textarea
                     style={{ resize: "none" }}

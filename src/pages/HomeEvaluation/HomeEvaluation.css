@@ -1,505 +1,287 @@
-.contact-us-container{
-    width: 100%;
-    overflow-y: hidden;
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    background-color: #141515;
+/* ==========================================================================
+   Shared layout and form styles for the Free Home Evaluation, Fair Cash
+   Offer and Senior Transition Services pages.
+   ========================================================================== */
+
+/* === Page layout === */
+.contact-us-container {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(2.5rem, 6vw, 7rem);
+  align-items: start;
+  width: 100%;
+  /* Top padding clears the fixed navbar and leaves breathing room below it */
+  padding: 13rem 5% 7rem;
+  background-color: #141515;
 }
 
-.contact-us-left-container{
-    height: 100%;
-    width: 50%;
-    padding-left: 6rem;
-    padding-top: 9rem;
+/* The footer reserves half the screen height; these pages set their own gap */
+.contact-us-container + .footer-container {
+  height: auto;
 }
 
+/* Keep react-toastify's wrapper from taking up a grid cell */
+.contact-us-container > .Toastify {
+  display: contents;
+}
+
+/* === Info column === */
+.contact-us-left-container {
+  padding-top: 2.5rem;
+}
 
 .contact-us-heading {
-    font-size: clamp(2rem, 1.4rem + 2.2vw, 2.75rem);
-    font-weight: 400;
-    line-height: 1.2;
-    font-family: 'Montserrat', sans-serif;
-    color: white;
+  font-family: "Montserrat", sans-serif;
+  font-size: clamp(2rem, 1.4rem + 2.2vw, 2.75rem);
+  font-weight: 400;
+  line-height: 1.2;
+  color: white;
+  margin: 0;
 }
 
-.contact-us-text-secondary{
-    font-size: clamp(1rem, 0.92rem + 0.3vw, 1.125rem);
-    line-height: 1.7;
-    font-family: 'Poppins';
-    color: white;
-    margin-bottom: 2rem;
-    margin-top: 1rem;
-    font-weight: 300;
-    width: 90%;
-    max-width: 36rem;
+.contact-us-heading::after,
+.contact-us-form-heading::after {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 2px;
+  background-color: #d39f10;
+  margin-top: 1rem;
 }
 
-.contact-us-detail-row{
-    height: 2rem;
-    width: 100%;
-    display: flex;
-    flex-direction: row;
-    justify-content: flex-start;
-    align-items: center;
-    margin-bottom: 2rem;
-    gap: 1.2rem;
-    padding-left: 0.4rem;
+.contact-us-text-secondary {
+  max-width: 36rem;
+  margin-top: 1.75rem;
+  font-family: "Poppins", sans-serif;
+  font-size: clamp(1rem, 0.92rem + 0.3vw, 1.125rem);
+  font-weight: 300;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.92);
 }
 
-.contact-us-detail-row img {
-    height: 1.6rem;
-    width: 1.6rem;
+.contact-us-detail-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.25rem;
 }
 
-.contact-us-detail{
-    font-size: 1rem;
-    color: white;
-    font-family: 'Poppins';
-    margin-bottom: 0px;
-    font-weight: 400;
+.contact-us-text-secondary + .contact-us-detail-row {
+  margin-top: 2.5rem;
 }
 
-
-.contact-us-right-container{
-    height: 100%;
-    width: 50%;
-    display: flex;
-    justify-content: center;
-    margin-top: 8rem;
+.contact-us-detail {
+  font-family: "Poppins", sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  color: white;
 }
 
+/* === Form card === */
+.contact-us-right-container {
+  display: flex;
+  justify-content: flex-end;
+}
 
 .contact-us-form {
-    width: 80%;
-    background-color: #1E2020;
-    border-radius: 1.25rem;
-    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
-    margin-top: 1rem;
-    margin-bottom: 1rem;
-    padding: 1.25rem 1rem;
+  width: 100%;
+  max-width: 44rem;
+  padding: 2.5rem;
+  background-color: #1e2020;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 1.25rem;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
 }
 
-.contact-us-form-heading{
-    font-size: clamp(1.4rem, 1.15rem + 0.9vw, 1.75rem);
-    font-weight: 500;
-    font-family: 'Montserrat', sans-serif;
-    padding-left: 2rem;
-    padding-top: 0.75rem;
-    color: white;
+.contact-us-form-heading {
+  font-family: "Montserrat", sans-serif;
+  font-size: clamp(1.4rem, 1.15rem + 0.9vw, 1.75rem);
+  font-weight: 500;
+  line-height: 1.3;
+  color: white;
 }
 
-
-.contact-us-form-text-secondary{
-    font-size: 0.95rem;
-    font-family: 'Poppins';
-    padding-left: 2rem;
-    margin-bottom: 1.25rem;
-    color: white;
-    font-weight: 400;
+.contact-us-form-text-secondary {
+  margin: 1.25rem 0 2rem;
+  font-family: "Poppins", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 300;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.85);
 }
 
-.form-row{
-    display: flex;
-    flex-direction: row;
-    justify-content: space-evenly;
-    padding-left: 1.5rem;
-    padding-right: 1.5rem;
-    gap: 1rem;
+/* === Fields === */
+.form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  margin-bottom: 1.25rem;
 }
 
+.form-row:last-child {
+  margin: 1.75rem 0 0;
+}
 
 .input-container {
-    position: relative;
-    width: 100%;
-    height: auto;
-    margin-bottom: 0.75rem;
+  position: relative;
+  flex: 1 1 8rem;
+  min-width: 0;
 }
 
-.form-button{
-    position: relative;
-    width: 100%;
-    height: 2.6rem;
-    border: none;
-    border-radius: 0.75rem;
-    font-size: 1rem;
-    outline: none;
-    color: #141515;
-    font-weight: 500;
-    background-color: white;
-    margin-bottom: 0.5rem;
+/* Email and phone sit side by side only when both have enough room */
+.form-row-contact .input-container {
+  flex-basis: 14rem;
 }
 
-.form-button:hover{
-    background-color: rgb(200, 200, 200);
-    transition: all 0.3s ease-in-out;
+.input-container input,
+.input-container select,
+.input-container textarea {
+  display: block;
+  width: 100%;
+  padding: 0 1.1rem;
+  background-color: #141515;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 0.75rem;
+  outline: none;
+  font-size: 1rem;
+  font-weight: 400;
+  color: white;
+  transition: border-color 0.2s ease;
 }
 
-.input-container input, select {
-    width: 100%;
-    height: 2.4rem;
-    background-color: #141515;
-    border: 1px solid #141515;
-    border-radius: 0.75rem;
-    padding-left: 1rem;
-    font-size: 1rem;
-    font-weight: 400;
-    outline: none;
-    color: white;
+.input-container input,
+.input-container select {
+  height: 3.25rem;
+}
+
+.input-container textarea {
+  height: 8.5rem;
+  padding-top: 0.9rem;
+  padding-bottom: 0.9rem;
+  line-height: 1.6;
+}
+
+.input-container input::placeholder,
+.input-container textarea::placeholder {
+  color: #b5b5b5;
+  opacity: 1;
+}
+
+.input-container input:hover,
+.input-container select:hover,
+.input-container textarea:hover {
+  border-color: rgba(255, 255, 255, 0.28);
+}
+
+.input-container input:focus,
+.input-container select:focus,
+.input-container textarea:focus {
+  border-color: #d39f10;
 }
 
 /* Custom chevron so the arrow sits comfortably inside the field */
 .input-container select {
-    -webkit-appearance: none;
-    -moz-appearance: none;
-    appearance: none;
-    padding-right: 2.75rem;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23ffffff' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
-    background-repeat: no-repeat;
-    background-position: right 1.25rem center;
-    background-size: 12px 8px;
-    cursor: pointer;
-}
-
-.input-container textarea {
-    width: 100%;
-    height: 4.5rem;
-    background-color: #141515;
-    border: 1px solid #141515;
-    border-radius: 0.75rem;
-    padding-left: 1rem;
-    padding-right: 1rem;
-    font-size: 1rem;
-    font-weight: 400;
-    outline: none;
-    color: white;
-}
-
-.input-container input::placeholder {
-    color: #CCCCCC;
-}
-
-
-.input-container textarea::placeholder {
-    color: #CCCCCC;
-}
-
-.input-container img + input {
-    padding-left: 2.5rem;
-}
-
-.input-container input:focus {
-    border-color: white;
-    box-shadow: none;
-}
-
-
-.input-container textarea:focus {
-    border-color: white;
-    box-shadow: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  padding-right: 3rem;
+  text-overflow: ellipsis;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23ffffff' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1.25rem center;
+  background-size: 12px 8px;
+  cursor: pointer;
 }
 
 .input-container img {
-    position: absolute;
-    width: 1rem;
-    height: 1rem;
-    left: 1rem;
-    top: 50%;
-    transform: translateY(-50%);
-    color: #CCCCCC;
-    font-size: 1rem;
-    margin-right: 1rem;
+  position: absolute;
+  left: 1.1rem;
+  top: 50%;
+  width: 1rem;
+  height: 1rem;
+  transform: translateY(-50%);
+  pointer-events: none;
 }
 
+.input-container img + input {
+  padding-left: 2.9rem;
+}
+
+/* === Submit button === */
+.form-button {
+  width: 100%;
+  height: 3.25rem;
+  border: none;
+  border-radius: 0.75rem;
+  background-color: white;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #141515;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.form-button:hover {
+  background-color: rgb(200, 200, 200);
+}
+
+.form-button:focus-visible {
+  outline: 2px solid #d39f10;
+  outline-offset: 3px;
+}
 
 .spinner {
-    display: inline-block;
-    width: 1rem;
-    height: 1rem;
-    border: 2px solid #141515;
-    border-top: 2px solid transparent;
-    border-radius: 50%;
-    animation: spin 0.6s linear infinite;
-    vertical-align: middle;
+  display: inline-block;
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid #141515;
+  border-top: 2px solid transparent;
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+  vertical-align: middle;
 }
 
 @keyframes spin {
-    0% { transform: rotate(0deg); }
-    100% { transform: rotate(360deg); }
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
 }
 
-
-@media (max-width: 1300px) {
-
-
-    .contact-us-left-container{
-        padding-left: 3rem;
-        padding-top: 9rem;
-    }
-
-
-
-    .contact-us-text-secondary{
-        padding-left: 0.2rem;
-        margin-top: 1.5rem;
-    }
-
-    .contact-us-detail-row{
-        margin-bottom: 1rem;
-        gap: 0.8rem;
-        padding-left: 0.2rem;
-    }
-
-    .contact-us-detail-row img{
-        height: 1.3rem;
-        width: 1.3rem;
-    }
-
-    .contact-us-detail{
-        font-size: 0.95rem;
-    }
-
-
-    .contact-us-right-container{
-        margin-top: 8rem;
-    }
-
-    .contact-us-form {
-        padding: 1rem;
-    }
-
-
-    .contact-us-form-heading{
-        padding-left: 1.5rem;
-        padding-top: 0.5rem;
-    }
-
-
-    .contact-us-form-text-secondary{
-        font-size: 0.9rem;
-        padding-left: 1.5rem;
-        margin-bottom: 1rem;
-    }
-
-    .form-row{
-        padding-left: 1rem;
-        padding-right: 1rem;
-        gap: 0.5rem;
-    }
-
-
-    .input-container {
-        margin-bottom: 0.7rem;
-    }
-
-    .form-button{
-        height: 2.4rem;
-        font-size: 16px;
-        margin-bottom: 0.5rem;
-    }
-
-
-    .input-container input, select {
-        height: 2.4rem;
-        font-size: 16px;
-    }
-
-    .input-container textarea {
-        height: 4.5rem;
-        font-size: 16px;
-    }
+/* Short laptop screens: a little less space above, same field sizes */
+@media (min-width: 1025px) and (max-height: 800px) {
+  .contact-us-container {
+    padding-top: 11rem;
+  }
 }
 
+/* === Tablet and mobile: one column === */
+@media (max-width: 1024px) {
+  .contact-us-container {
+    grid-template-columns: minmax(0, 40rem);
+    justify-content: center;
+    row-gap: 3.5rem;
+    padding: 10rem 5% 5rem;
+  }
 
-@media (max-width: 768px) {
+  .contact-us-left-container {
+    padding-top: 0;
+  }
 
-    .contact-us-container{
-        flex-direction: column;
-        justify-content: start;
-        align-items: center;
-    }
-
-    .contact-us-left-container{
-        height: auto;
-        width: 100%;
-        padding-left: 0rem;
-        padding-top: 6rem;
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-    }
-
-    .contact-us-heading {
-        text-align: center;
-    }
-
-    .contact-us-text-secondary{
-        text-align: center;
-        width: 90%;
-        margin-bottom: 1rem;
-        margin-top: 1rem;
-    }
-
-    .contact-us-detail-row{
-        width: auto;
-        margin-bottom: 0.5rem;
-    }
-
-    .contact-us-right-container{
-        margin-top: 0rem;
-        height: auto;
-        width: 100%;
-    }
-
-    .contact-us-form {
-        height: 100%;
-        width: 90%;
-        padding: 0.5rem;
-    }
-}
-
-/* Short laptop screens: keep the whole form visible without scrolling */
-@media (min-width: 1025px) and (max-height: 780px) {
-    .contact-us-left-container {
-        padding-top: 7.5rem;
-    }
-
-    .contact-us-right-container {
-        margin-top: 7.5rem;
-    }
-
-    .contact-us-form {
-        margin-top: 0;
-        margin-bottom: 0.5rem;
-        padding: 0.75rem 1rem;
-    }
-
-    .contact-us-form-heading {
-        padding-top: 0.25rem;
-        font-size: 1.35rem;
-    }
-
-    .contact-us-form-text-secondary {
-        margin-bottom: 0.75rem;
-        font-size: 0.85rem;
-    }
-
-    .input-container {
-        margin-bottom: 0.5rem;
-    }
-
-    .input-container input, select {
-        height: 2.2rem;
-    }
-
-    .input-container textarea {
-        height: 3.5rem;
-    }
-
-    .form-button {
-        height: 2.3rem;
-        margin-bottom: 0.25rem;
-    }
-}
-
-
-@media (min-width: 769px) {
-    .contact-us-heading {
-        margin-top: -0.35rem;
-    }
-}
-
-
-/* ==========================================================================
-   Two-column layout (tablet/desktop): shared with Fair Cash Offer page.
-   Columns share the navbar's side margins, start on the same line and
-   stretch to equal height; the info column pins its last block to the
-   bottom so both columns end on the same line.
-   ========================================================================== */
-.contact-us-heading::after,
-.contact-us-form-heading::after {
-    content: "";
-    display: block;
-    width: 3rem;
-    height: 2px;
-    background-color: #d39f10;
-    margin-top: 0.7rem;
-}
-
-.contact-us-form-text-secondary {
-    margin-top: 0.75rem;
-}
-
-@media (min-width: 769px) {
-    .contact-us-container {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        padding: 9rem 5% 4rem;
-        column-gap: clamp(2rem, 5vw, 6rem);
-        align-items: stretch;
-    }
-
-    .contact-us-left-container {
-        width: auto;
-        height: auto;
-        padding: 0;
-        display: flex;
-        flex-direction: column;
-    }
-
-    .contact-us-right-container {
-        width: auto;
-        height: auto;
-        margin: 0;
-        display: flex;
-    }
-
-    .contact-us-form {
-        width: 100%;
-        margin: 0;
-    }
-
-    .contact-us-text-secondary {
-        padding-left: 0;
-        margin-top: 1rem;
-    }
-
-    .contact-us-detail-row {
-        padding-left: 0;
-    }
-
-    /* react-toastify's wrapper is rendered inside the container; keep it
-       out of the flex layout so it doesn't create an extra column/gap */
-    .contact-us-container > .Toastify {
-        display: contents;
-    }
-
-    .contact-us-text-secondary + .contact-us-detail-row {
-        margin-top: 1.5rem;
-    }
-
-    .contact-us-detail-row:last-child,
-    .cash-offer-points {
-        margin-bottom: 0;
-    }
-
-    .cash-offer-points ul {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        column-gap: 1.5rem;
-    }
-}
-
-@media (min-width: 1025px) and (max-height: 780px) {
-    .contact-us-container {
-        padding-top: 7.5rem;
-    }
+  .contact-us-text-secondary {
+    max-width: none;
+  }
 }
 
 @media (max-width: 768px) {
-    .contact-us-heading::after {
-        margin-left: auto;
-        margin-right: auto;
-    }
+  .contact-us-container {
+    row-gap: 3rem;
+    padding-top: 9rem;
+    padding-bottom: 4rem;
+  }
+
+  .contact-us-form {
+    padding: 2rem 1.5rem;
+  }
 }

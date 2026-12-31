@@ -54,7 +54,7 @@ const ExtraDetailSection = () => {
           <br />
           <br />
           <br />
-          Know someone selling? Earn $500+ for a referral!
+          Know someone selling? Earn a referral fee!
         </p>
         <button className="contact-btn" onClick={() => setIsModalOpen(true)}>
           Refer

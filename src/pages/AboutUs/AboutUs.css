@@ -1,0 +1,128 @@
+.about-page {
+  padding: 12rem 5% 7rem;
+  background-color: #141515;
+  color: white;
+  font-family: "Quicksand", sans-serif;
+}
+
+/* The footer reserves half the screen height; this page sets its own gap */
+.about-page + .footer-container {
+  height: auto;
+}
+
+.about-inner {
+  max-width: 68rem;
+  margin: 0 auto;
+}
+
+.about-page h1 {
+  margin: 0 0 5rem;
+  font-size: clamp(2rem, 1.4rem + 2.2vw, 2.75rem);
+  font-weight: 300;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* Round photo beside the bio, switching sides on every other person */
+.about-person {
+  display: flex;
+  align-items: center;
+  gap: 4.5rem;
+}
+
+.about-person:nth-of-type(even) {
+  flex-direction: row-reverse;
+}
+
+.about-person + .about-person {
+  margin-top: 6rem;
+}
+
+.about-person img {
+  flex: none;
+  width: 18rem;
+  height: 18rem;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 25%;
+}
+
+/* The Eagle Star logo is transparent and drawn for a white background */
+.about-person img[alt^="Eagle Star"] {
+  background-color: white;
+}
+
+.about-page h2 {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  font-size: clamp(1.5rem, 1.3rem + 0.7vw, 1.9rem);
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.about-page p {
+  margin: 0;
+  font-size: 1.0625rem;
+  font-weight: 500;
+  line-height: 1.75;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.about-page p + p {
+  margin-top: 0.9rem;
+}
+
+.about-page .about-role {
+  margin: 0.3rem 0 1.25rem;
+  font-size: 1rem;
+  color: #d39f10;
+}
+
+@media (max-width: 1024px) {
+  .about-page {
+    padding-top: 10rem;
+    padding-bottom: 5rem;
+  }
+
+  .about-page h1 {
+    margin-bottom: 4rem;
+  }
+
+  .about-person {
+    gap: 3rem;
+  }
+
+  .about-person img {
+    width: 14rem;
+    height: 14rem;
+  }
+}
+
+@media (max-width: 700px) {
+  .about-page {
+    padding-top: 9rem;
+  }
+
+  .about-page h1 {
+    margin-bottom: 3rem;
+  }
+
+  .about-person,
+  .about-person:nth-of-type(even) {
+    flex-direction: column;
+    gap: 1.75rem;
+  }
+
+  .about-person + .about-person {
+    margin-top: 4.5rem;
+  }
+
+  .about-page h2,
+  .about-page .about-role {
+    text-align: center;
+  }
+
+  .about-page p {
+    font-size: 1rem;
+  }
+}

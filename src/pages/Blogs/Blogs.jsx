@@ -1,20 +1,12 @@
 import { Helmet } from "react-helmet";
 import blogs from "../../data/blogs";
+import BlogCard from "../../components/BlogCard/BlogCard";
 import "./Blogs.css";
 
 const SITE = "https://postoakrealtytx.com";
 const absolute = (u) => (u && u.startsWith("/") ? `${SITE}${u}` : u);
 
-const formatDate = (iso) => {
-  const d = new Date(`${iso}T00:00:00`);
-  return Number.isNaN(d.getTime())
-    ? iso
-    : d.toLocaleDateString("en-US", {
-        year: "numeric",
-        month: "long",
-        day: "numeric",
-      });
-};
+const COMPANY = "Post Oak Realty Advisors";
 
 const Blogs = () => {
   const allKeywords = [
@@ -28,13 +20,19 @@ const Blogs = () => {
     "@type": "Blog",
     name: "Post Oak Realty Advisors Blog",
     url: `${SITE}/blogs`,
-    publisher: { "@type": "Organization", name: "Post Oak Realty Advisors" },
+    publisher: { "@type": "Organization", name: COMPANY },
     blogPost: blogs.map((b) => ({
       "@type": "BlogPosting",
       headline: b.title,
       description: b.description,
       datePublished: b.date,
-      author: { "@type": "Person", name: b.author },
+      author: {
+        "@type": b.author === COMPANY ? "Organization" : "Person",
+        name: b.author,
+      },
+      articleSection: b.category,
+      timeRequired: b.readTime ? `PT${b.readTime}M` : undefined,
+      abstract: (b.topics || []).join(". "),
       image: absolute(b.thumbnail),
       url: absolute(b.pdfUrl),
       keywords: (b.keywords || []).join(", "),
@@ -47,7 +45,7 @@ const Blogs = () => {
         <title>Blog | Houston Real Estate Tips | Post Oak Realty Advisors</title>
         <meta
           name="description"
-          content="Houston real estate insights from Post Oak Realty Advisors: tips on selling your home, pre-sale renovations, cash offers and more."
+          content="Houston real estate insights from Post Oak Realty Advisors: tips on selling your home, senior living costs, home equity in retirement and more."
         />
         <meta name="keywords" content={allKeywords} />
         <link rel="canonical" href={`${SITE}/blogs`} />
@@ -76,28 +74,7 @@ const Blogs = () => {
         ) : (
           <div className="blogs-grid">
             {blogs.map((b) => (
-              <a
-                key={b.id}
-                className="blog-card"
-                href={b.pdfUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                title={`Read: ${b.title} (PDF)`}
-              >
-                <div className="blog-thumb">
-                  <img src={b.thumbnail} alt={b.title} loading="lazy" />
-                </div>
-                <div className="blog-body">
-                  <div className="blog-meta">
-                    <span>{b.author}</span>
-                    <span aria-hidden="true">•</span>
-                    <time dateTime={b.date}>{formatDate(b.date)}</time>
-                  </div>
-                  <h2>{b.title}</h2>
-                  <p>{b.description}</p>
-                  <span className="blog-link">Read article (PDF) &rarr;</span>
-                </div>
-              </a>
+              <BlogCard key={b.id} blog={b} />
             ))}
           </div>
         )}

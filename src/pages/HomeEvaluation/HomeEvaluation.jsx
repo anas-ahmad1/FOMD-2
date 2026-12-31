@@ -27,6 +27,7 @@ const HomeEvaluation = () => {
     setIsSubmitting(true);
 
     const formData = {
+      formType: "Free Home Evaluation",
       firstName: formValues.firstName,
       lastName: formValues.lastName,
       email: formValues.email,
@@ -151,9 +152,9 @@ const HomeEvaluation = () => {
         <div className="contact-us-left-container">
           <div className="contact-us-heading">Free Home Evaluation</div>
           <div className="contact-us-text-secondary">
-            Curious about your home&apos;s value ? We provide a no-obligation home
+            Curious about your home&apos;s value? We provide a no-obligation home
             evaluation to help understand your property&apos;s market potential and
-            work with you on the best strategies allowing you to make and
+            work with you on the best strategies allowing you to make an
             informed decision and sell quickly for top dollar!
           </div>
           <div className="contact-us-detail-row">
@@ -210,7 +211,7 @@ const HomeEvaluation = () => {
                   />
                 </div>
               </div>
-              <div className="form-row">
+              <div className="form-row form-row-contact">
                 <div className="input-container">
                   <img
                     src={FormEmail}
@@ -228,8 +229,6 @@ const HomeEvaluation = () => {
                     }
                   />
                 </div>
-              </div>
-              <div className="form-row">
                 <div className="input-container">
                   <img
                     src={FormMobile}

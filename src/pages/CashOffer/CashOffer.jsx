@@ -211,7 +211,7 @@ const CashOffer = () => {
                   />
                 </div>
               </div>
-              <div className="form-row">
+              <div className="form-row form-row-contact">
                 <div className="input-container">
                   <img
                     src={FormEmail}
@@ -229,8 +229,6 @@ const CashOffer = () => {
                     }
                   />
                 </div>
-              </div>
-              <div className="form-row">
                 <div className="input-container">
                   <img
                     src={FormMobile}

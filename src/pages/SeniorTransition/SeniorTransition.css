@@ -1,0 +1,21 @@
+/* Layout and form styles are shared with the Free Home Evaluation page;
+   the arrow list styles are shared with the Fair Cash Offer page. */
+.senior-services h2 {
+  font-family: "Montserrat", sans-serif;
+  font-size: clamp(1.3rem, 1.1rem + 0.7vw, 1.6rem);
+  font-weight: 500;
+  margin-bottom: 0.75rem;
+}
+
+.senior-services p {
+  margin-bottom: 1.25rem;
+}
+
+.cash-offer-points.senior-services ul {
+  grid-template-columns: 1fr;
+}
+
+/* Keep wrapped lines aligned with the text instead of under the arrow */
+.senior-services li {
+  display: flex;
+}

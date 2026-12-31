@@ -54,7 +54,7 @@ const LuxurySection = () => {
                 {inView && (
                   <CountUp
                     start={0}
-                    end={220}
+                    end={245}
                     duration={2}
                     separator=","
                     prefix="$"
@@ -67,7 +67,7 @@ const LuxurySection = () => {
 
             <div className="stat-box">
               <span className="value">
-                {inView && <CountUp start={0} end={20} duration={2} suffix="+" />}
+                {inView && <CountUp start={0} end={25} duration={2} suffix="+" />}
               </span>
               <span className="label">Successful Renovations</span>
             </div>

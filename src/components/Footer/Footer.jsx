@@ -60,7 +60,7 @@ const Footer = () => {
 
           <div className="footer-row">
             <div className="footer-text">
-              &copy; 2025 Post Oak Realty Advisors | All rights Reserved
+              &copy; 2027 Post Oak Realty Advisors | All rights Reserved
             </div>
           </div>
 

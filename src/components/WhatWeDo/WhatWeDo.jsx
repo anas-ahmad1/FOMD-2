@@ -23,6 +23,12 @@ const WhatWeDo = () => {
       linkText: "Get Your Fair Cash Offer",
       to: "/cash-offer",
     },
+    {
+      title: "A Move Made Easier",
+      text: "Moving from a longtime family home can be an emotional and complicated decision. We specialize in helping seniors and their families navigate this transition with clarity, compassion, and confidence. From preparing your home for sale to coordinating your move, we help manage the details so you and your family can focus on what’s next.",
+      linkText: "Explore Senior Transition Services",
+      to: "/senior-transition-services",
+    },
   ];
 
   return (

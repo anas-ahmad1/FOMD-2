@@ -8,12 +8,14 @@ import Navbar from "./components/Navbar/Navbar.jsx";
 import Homepage from "./pages/Homepage/Homepage.jsx";
 import HomeEvaluation from "./pages/HomeEvaluation/HomeEvaluation.jsx";
 import CashOffer from "./pages/CashOffer/CashOffer.jsx";
+import SeniorTransition from "./pages/SeniorTransition/SeniorTransition.jsx";
 import Blogs from "./pages/Blogs/Blogs.jsx";
 import NotFound from "./pages/NotFound/NotFound.jsx";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Footer from "./components/Footer/Footer.jsx";
 import AboutUs from "./pages/AboutUs/AboutUs.jsx";
 import usePageTracking from "./hooks/usePageTracking.js";
+import useScrollToTop from "./hooks/useScrollToTop.js";
 
 function App() {
   return (
@@ -21,11 +23,16 @@ function App() {
       <div className="app-container">
         <Router>
           <PageTracker />
+          <ScrollToTop />
           <Navbar />
           <Routes>
             <Route path="/" element={<Homepage />} />
             <Route path="/home-evaluation" element={<HomeEvaluation />} />
             <Route path="/cash-offer" element={<CashOffer />} />
+            <Route
+              path="/senior-transition-services"
+              element={<SeniorTransition />}
+            />
             <Route path="/about-us" element={<AboutUs />} />
             <Route path="/blogs" element={<Blogs />} />
             <Route path="*" element={<NotFound />} />
@@ -39,6 +46,11 @@ function App() {
 
 function PageTracker() {
   usePageTracking();
+  return null;
+}
+
+function ScrollToTop() {
+  useScrollToTop();
   return null;
 }
 

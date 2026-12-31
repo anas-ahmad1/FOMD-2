@@ -7,12 +7,16 @@ const Portfolio = () => {
 
   useEffect(() => {
     const importImages = async () => {
-      const images = Object.values(
-        import.meta.glob("../../assets/portfolio/*.jpg", {
-          eager: true,
-          import: "default",
-        })
-      );
+      const files = import.meta.glob("../../assets/portfolio/*.jpg", {
+        eager: true,
+        import: "default",
+      });
+
+      // Newest first: the highest-numbered picture (GalleryNN.jpg) opens the gallery
+      const number = (path) => Number(path.match(/(\d+)\.jpg$/)?.[1] ?? 0);
+      const images = Object.keys(files)
+        .sort((a, b) => number(b) - number(a))
+        .map((path) => files[path]);
 
       setImages(images);
     };

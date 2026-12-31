@@ -125,6 +125,20 @@ const Navbar = () => {
 
             <div
               className={`nav-item ${
+                location.pathname === "/senior-transition-services" ? "active" : ""
+              }`}
+            >
+              <Link
+                className="nav-link"
+                to="/senior-transition-services"
+                onClick={closeMenu}
+              >
+                Senior Transition Services
+              </Link>
+            </div>
+
+            <div
+              className={`nav-item ${
                 location.pathname === "/about-us" ? "active" : ""
               }`}
             >

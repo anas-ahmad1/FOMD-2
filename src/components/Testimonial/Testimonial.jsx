@@ -3,9 +3,34 @@ import Slider from "react-slick";
 import "./Testimonial.css";
 
 const Testimonial = () => {
-  // To add a review, paste a new entry at the end with the next unused id:
-  // { id: 11, text: "Review text", name: "First L", date: "01 Nov, 2025" },
+  // Sorted by date, latest first. To add a review, paste a new entry in date
+  // order (newest at the top) with the next unused id:
+  // { id: 15, text: "Review text", name: "First L", date: "01 Nov, 2025" },
   const testimonials = [
+    {
+      id: 11,
+      text: "We are thoroughly pleased with the team of Neal and Puja, they handled the sale of our house seamlessly and sold our house in 1 day. They communicated exceptionally and explained each step.",
+      name: "John C",
+      date: "06 Aug, 2026",
+    },
+    {
+      id: 12,
+      text: "Neal and Puja were amazing, Neal handled remodeling the 2 bathrooms prior to listing, he also managed the inspection report issues, they sold my home while no other homes were being sold in my neighborhood. The affordable updates they did helped my house stand out from the competition.",
+      name: "Glenda M",
+      date: "Jul, 2026",
+    },
+    {
+      id: 13,
+      text: "I'm super pleased with Neal, we have been communicating for 1 year regarding the sale of my home, when it was time to sell Neal bought my home for higher than anyone else would have offered, he also physically helped me pack and move to a senior community.",
+      name: "Gilbert M",
+      date: "Jan, 2026",
+    },
+    {
+      id: 14,
+      text: "My wife and I wanted to move into a senior community, we contacted Neal and Puja, they helped solve our problems and offered a number on our house that beat any other offer, additionally they moved us into the senior living community and paid for our community fee which was a huge relief, I truly appreciate their dedication to helping us.",
+      name: "Gregory G",
+      date: "Nov, 2025",
+    },
     {
       id: 1,
       text: "Working with Neal and Puja was a delight. They provided guidance and calmness throughout the entire sale. I've already recommended them to my family and friends.",
@@ -49,16 +74,16 @@ const Testimonial = () => {
       date: "18 Jan, 2024",
     },
     {
-      id: 8,
-      text: "Neal made my home-selling experience effortless. I had a house full of furniture and items I didn’t want to deal with — they bought the home for a fair price and even managed the estate sale profits. Smooth and professional!",
-      name: "Mary B",
-      date: "22 Oct, 2023",
-    },
-    {
       id: 9,
       text: "I went with their cash offer because they were efficient, fair, and understanding of my situation. Neal made the process simple and handled all associated costs.",
       name: "Sandy K",
       date: "15 Dec, 2023",
+    },
+    {
+      id: 8,
+      text: "Neal made my home-selling experience effortless. I had a house full of furniture and items I didn’t want to deal with — they bought the home for a fair price and even managed the estate sale profits. Smooth and professional!",
+      name: "Mary B",
+      date: "22 Oct, 2023",
     },
     {
       id: 10,

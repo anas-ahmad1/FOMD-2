@@ -9,10 +9,10 @@ const socialImage = "https://postoakrealtytx.com/og-image.png";
 const teamMembers = [
   {
     name: "Neal Birak",
-    role: "Co-Founder",
+    role: "Founder",
     image: teamMember1,
     bio: [
-      "Neal Birak is a seasoned passionate real estate professional and co-founder of Post Oak Realty Advisors, bringing years of experience in buying, selling, developing and investing in homes.",
+      "Neal Birak is a seasoned passionate real estate professional and founder of Post Oak Realty Advisors, bringing years of experience in buying, selling, developing and investing in homes.",
       "Known for his honesty, integrity, and boutique approach, Neal provides personalized guidance that helps homeowners maximize equity, navigate complex sales, and make confident, informed decisions.",
       "He also has extensive knowledge of construction and design and has been consulting on new construction projects, giving him a unique ability to evaluate properties and advise clients on renovations or investments.",
       "Beyond real estate, Neal is an active community leader and youth coach, dedicated to mentoring and giving back, and he approaches everything he does with passion, energy, and unwavering commitment. Neal's mission is to make buying or selling a home stress-free, profitable, and personal, while positively impacting the community along the way.",
@@ -91,7 +91,7 @@ const AboutUs = () => {
         />
         <meta
           name="twitter:description"
-          content="Our co-founders and partners bring expertise in renovations, home sales, and ethical real estate investing to every client."
+          content="Our founders and partners bring expertise in renovations, home sales, and ethical real estate investing to every client."
         />
         <meta name="twitter:image" content={socialImage} />
 

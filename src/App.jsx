@@ -14,6 +14,7 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Footer from "./components/Footer/Footer.jsx";
 import AboutUs from "./pages/AboutUs/AboutUs.jsx";
 import usePageTracking from "./hooks/usePageTracking.js";
+import useScrollToTop from "./hooks/useScrollToTop.js";
 
 function App() {
   return (
@@ -21,6 +22,7 @@ function App() {
       <div className="app-container">
         <Router>
           <PageTracker />
+          <ScrollToTop />
           <Navbar />
           <Routes>
             <Route path="/" element={<Homepage />} />
@@ -39,6 +41,11 @@ function App() {
 
 function PageTracker() {
   usePageTracking();
+  return null;
+}
+
+function ScrollToTop() {
+  useScrollToTop();
   return null;
 }
 
